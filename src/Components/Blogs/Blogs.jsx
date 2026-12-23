@@ -1,8 +1,8 @@
 import React from 'react'
 import Blog1 from '../../assets/Blog1.jpg'
-import Blog2 from '../../assets/Blog2.png'
-import Blog3 from '../../assets/Blog3.png'
-import Blog4 from '../../assets/Blog4.png'
+import Blog2 from '../../assets/blog2.png'
+import Blog3 from '../../assets/blog3.png'
+import Blog4 from '../../assets/blog4.png'
 
 
 const blogs = () => {

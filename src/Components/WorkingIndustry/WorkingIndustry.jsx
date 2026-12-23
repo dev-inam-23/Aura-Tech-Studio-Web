@@ -2,7 +2,7 @@ import React, { useRef } from 'react'
 import Vector1 from '../../assets/Component 31.png'
 import Vector2 from '../../assets/Component 32.png'
 import Vector3 from '../../assets/Component 33.png'
-import Vector4 from '../../assets/Component 34.png'
+import Vector4 from '../../assets/component 34.png'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
