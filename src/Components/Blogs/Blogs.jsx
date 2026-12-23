@@ -5,7 +5,7 @@ import Blog3 from '../../assets/blog3.png'
 import Blog4 from '../../assets/blog4.png'
 
 
-const blogs = () => {
+const Blogs = () => {
       const blogs = [
     
     {
