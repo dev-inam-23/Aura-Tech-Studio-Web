@@ -5,13 +5,13 @@ import Blog3 from '../../assets/Blog3.png'
 import Blog4 from '../../assets/Blog4.png'
 
 
-const Blogs = () => {
+const blogs = () => {
       const blogs = [
     
     {
       title: "Web Development Insights",
       date: "28/05/2025",
-      image: Blog2,
+      image: Blog1,
     },{
       title: "UI/UX Design Trends",
       date: "28/05/2025",
