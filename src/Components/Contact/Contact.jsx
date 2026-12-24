@@ -44,7 +44,7 @@ function Contact() {
                         <div className='mt-4 sm:mt-8 lg:p-12 xl:p-20'>
                             <div className='flex w-fit items-center gap-2 mb-5'>
                                 <hr className='flex w-10 border-2 text-zinc-700 ' />
-                                <h1 className='text-[#534BC3] text-xl sm:text-2xl'>Contact Us</h1>
+                                <h1 className='text-[#534BC3] text-xl :text-2xl'>Contact Us</h1>
                             </div>
                             <h2 className='text-xl sm:text-2xl text-zinc-600 font-semibold mt-4 uppercase'>
                                 We're excited<br />

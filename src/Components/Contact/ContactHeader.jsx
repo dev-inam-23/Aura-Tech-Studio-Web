@@ -7,13 +7,13 @@ import Right from '../../assets/ContactRight.png'
 function ContactHeader() {
   return (
     <section>
-        <div className='max-w-350 mx-auto  bg-[#120F43] pt-10 text-amber-50 flex justify-between items-center '>
-             <div className='max-w-30 flex p-1'>
-                <img src={Left} alt="" />
+        <div className='max-w-350 mx-auto  bg-[#120F43] md:pt-10 pt-13 text-white flex justify-between items-center '>
+             <div className='md:max-w-30 w-24 flex-1 p-1'>
+                <img src={Left} alt="" className='w-full h-auto'/>
              </div>
-            <h1 className='font-bold  text-4xl   '>Contact Us</h1>
-            <div className='max-w-30 flex p-1'>
-                <img src={Right} alt="" />
+            <h1 className='font-bold  md:text-4xl  text-2xl text-nowrap  '>Contact Us</h1>
+            <div className='md:max-w-30 w-24 flex-1 p-1'>
+                <img src={Right} alt=""className='w-full h-auto' />
              </div>
         </div>
         <Contact/>
