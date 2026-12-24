@@ -36,14 +36,14 @@ function FAQs() {
   }
   return (
     <section>
-      <div className='max-w-[1400px] mx-auto lg:px-20 px-8 py-10 lg:py-30'>
-          < div className='flex  justify-center items-center gap-2 mb-5'> 
+      <div className='max-w-350 mx-auto lg:px-20 px-6 py-10 lg:py-30'>
+          < div className='flex  justify-center items-center gap-2 md:mb-5 mb-3'> 
               
-                <h2 className='text-zinc-800 font-semibold text-2xl'>Frequently Asked Questions<span className='text-[#534BC3]'>(FAQs)</span></h2>
+                <h2 className='text-zinc-800 font-semibold text-2xl tracking-tight'>Frequently Asked Questions<span className='text-[#534BC3]'>(FAQs)</span></h2>
                 
             </div>
 
-            <div className='max-w-[1000px] mx-auto mt-10 '>
+            <div className='max-w-250 mx-auto md:mt-10  '>
               {faqs.map((item,idx)=>{
 
                 let isOpen = false;
@@ -52,7 +52,7 @@ function FAQs() {
                 }
                 return(
                  <div key={idx} onClick={()=> handelClick(idx)} className=' cursor-pointer'>
-                   <div className='flex justify-between  items-center gap-5'>
+                   <div className='flex justify-between  items-center gap-2'>
                     <div className='flex gap-3 mt-5' >
                       <span className='text-gray-400 text-[18px] font-bold'>0{idx + 1}</span>
                       <h3 className='md:text-[18px] tracking-tight font-semibold'>{item.question}</h3>

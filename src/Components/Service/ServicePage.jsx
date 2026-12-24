@@ -32,11 +32,11 @@ function ServicePage({title,image,para}) {
                  <img src={SquareImg} alt="" className=' absolute  right-150 bottom-40 rounded-lg ' />
                  <img src={SquareImg} alt="" className=' absolute  left-110  bottom-10 rounded-lg ' />
                  
-         <div className='max-w-7xl mx-auto py-10 px-10 md:px-10 lg:py-20 lg:px-20   flex flex-col lg:flex-row 
+         <div className='max-w-7xl mx-auto py-10 px-7 md:px-10 lg:py-20 lg:px-20   flex flex-col lg:flex-row 
          justify-center items-center gap-5 lg:mt-5 md:mt-30 mt-25    '>
         <div className='  mx-auto  flex flex-col lg:pl-7    gap-y-5 z-40  '>
-            <h2 className='lg:text-5xl text-zinc-800 md:text-5xl text-3xl lg:font-semibold font-bold max-w-125 '  >{title}</h2>
-            <p className='max-w-100 text-[18px]'>{para} </p>
+            <h2 className='lg:text-5xl text-zinc-800 md:text-5xl text-2xl lg:font-semibold font-bold max-w-125 '  >{title}</h2>
+            <p className='max-w-100 md:text-[18px]'>{para} </p>
                  <div className='lg:mt-5 flex flex-row  text-nowraw z-40  w-fit'>
                     <Button text="Let's talk" bgColor='bg-[#534BC3]' textColor='text-white'/>
                     <Button text="Our Work"   />
@@ -44,7 +44,7 @@ function ServicePage({title,image,para}) {
 
               
         </div>
-           <div className='z-40 lg:pr-15 p-5'  >
+           <div className='z-40 lg:pr-15 lg:pt-6'  >
                     <img src={image} alt="" className='lg:max-w-92.5  object-cover' />
                  </div>
         </div> 

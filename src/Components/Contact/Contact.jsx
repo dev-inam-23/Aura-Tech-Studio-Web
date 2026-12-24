@@ -36,15 +36,15 @@ function Contact() {
     };
 
     return (
-        <section className=' bg-zinc-100 px-8 lg:px-10 max-w-[1400px] mx-auto'>
-            <div className='max-w-[1300px] mx-auto py-8 sm:py-10 lg:px-8 xl:px-20 '>
-                <div className='grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] max-w-[1140px] mx-auto lg:px-5 lg:py-16 gap-6 lg:gap-8'>
+        <section className=' bg-zinc-100 px-8 lg:px-10 max-w-350 mx-auto'>
+            <div className='max-w-325 mx-auto py-8  sm:py-10 lg:px-8 xl:px-20 '>
+                <div className='grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] max-w-285 mx-auto lg:px-5 lg:py-16 gap-6 lg:gap-8'>
                     {/* left side */}
                     <div className='w-full lg:p-5'>
                         <div className='mt-4 sm:mt-8 lg:p-12 xl:p-20'>
                             <div className='flex w-fit items-center gap-2 mb-5'>
                                 <hr className='flex w-10 border-2 text-zinc-700 ' />
-                                <h1 className='text-[#534BC3] text-xl :text-2xl'>Contact Us</h1>
+                                <h1 className='text-[#534BC3] md:text-xl text-2xl'>Contact Us</h1>
                             </div>
                             <h2 className='text-xl sm:text-2xl text-zinc-600 font-semibold mt-4 uppercase'>
                                 We're excited<br />
@@ -57,7 +57,7 @@ function Contact() {
                         </div>
                     </div>
                     {/* right side */}
-                    <div className='w-full bg-[#F8F8FB] rounded-[16px] p-4  md:p-8 relative overflow-hidden'>
+                    <div className='w-full bg-[#F8F8FB] rounded-2xl p-4  md:p-8 relative overflow-hidden'>
                         <h2 className='relative z-10 text-base sm:text-lg lg:text-[23px] font-semibold'>We’d love hear from You! <br /> Let’s get in touch</h2>
                         <img src={contactImg} alt="" className='absolute z-0 right-0 top-0 w-20 sm:w-24 md:w-30 pointer-events-none' />
                         <form onSubmit={handleSubmit} className='relative z-10 mt-4 lg:mt-8'>

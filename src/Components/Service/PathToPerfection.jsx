@@ -20,7 +20,7 @@ const steps = [
 function PathToPerfection() {
   const [active,setActive]=useState(0)
   return (
-    <section className='max-w-350 mx-auto md:px-20 px-10 lg:py-20 py-10 bg-[#120F43] text-white'>
+    <section className='max-w-350 mx-auto md:px-20 px-8 lg:py-20 py-10 bg-[#120F43] text-white'>
       <div className='flex flex-col'>
        <div className='max-w-185  '>
          <h2 className='font-semibold lg:text-[30px] md:text-3xl text-2xl '>Our Path to Perfection</h2>
@@ -56,8 +56,8 @@ function PathToPerfection() {
        </div>
        
         {/* mobile time line */}
-         <div className='flex flex-row items-center  gap-x-20 relative mt-10 md:flex lg:hidden ' >
-        <div className='h-full md:left-2.5 left-1  w-0.75 bg-zinc-300 absolute rounded-full'></div>
+         <div className='flex flex-row items-center  gap-x-15 relative mt-10 md:flex lg:hidden ' >
+        <div className='h-full md:left-2.2 left-1  w-0.75 bg-zinc-300 absolute rounded-full'></div>
         
         <div className='flex flex-start  relative '>
           
@@ -72,13 +72,17 @@ function PathToPerfection() {
         ))}
         </div> 
         </div> 
-        <div className=' md:max-w-100 max-w-75 '>
+          <div className=' md:max-w-100 max-w-75 hidden md:flex flex-col '>
           <h2 className='font-bold md:text-[30px] text-[18px] h-5'>Stage {String(active+1).padStart(2,"0")}</h2>
           <h3 className='font-bold md:text-2xl text-[16px] h-7.5 md:mt-8 mt-4 '>{steps[active].title}</h3>
           <p className='mt-6 text-zinc-100 md:h-22.5 h-47.5 text-[15px] leading-5'>{steps[active].desc}</p>
           </div>
        </div>
-       
+       <div className='  max-w-75 mt-5  flex flex-col lg:hidden md:hidden '>
+          <h2 className='font-bold md:text-[30px] text-[18px] '>Stage {String(active+1).padStart(2,"0")}</h2>
+          <h3 className='font-bold md:text-2xl text-[16px]   mt-2 '>{steps[active].title}</h3>
+          <p className='mt-3 text-zinc-100 h-[60px]  text-[15px] leading-5'>{steps[active].desc}</p>
+          </div>
 
       </div>
     </section>

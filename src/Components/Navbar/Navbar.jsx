@@ -23,12 +23,12 @@ function Navbar() {
 
   return (
   <header className=' max-w-350  mx-auto flex  justify-center   ' >
-    <nav className='flex justify-between items-center fixed lg:w-full py-2  mt-3 z-50 md:w-130  w-full
-    max-w-250 mx-auto bg-white rounded-lg px-5'>
+    <nav className='flex justify-between items-center fixed lg:w-full py-3  md:mt-3 z-50 md:w-130  w-full
+    max-w-290 mx-auto bg-white rounded-lg px-5'>
       <div className='p-1 flex justify-center '>
            <img src={logo} alt={logo} className='max-w-35' />
       </div>
-      <div className='  items-center gap-x-8 lg:flex hidden' >
+      <div className='  items-center gap-x-7 font-medium lg:flex hidden' >
         <Link to="/" className='text-zinc-700  hover:text-[#534BC3]'>Home</Link>
         <div className='relative'>
            <button onClick={()=>setServicesOpen(!servicesOpen)} className='flex items-center gap-2 text-zinc-700  hover:text-[#534BC3]'>
@@ -36,7 +36,7 @@ function Navbar() {
            </button>
            {
             servicesOpen && (
-              <div className='top-11 shadow-lg absolute bg-white py-2 px-2 rounded-lg w-52 flex flex-col '>
+              <div className='top-11 shadow-lg absolute bg-white py-2 px-2 rounded-lg font-medium w-52 flex flex-col '>
                  <Link to="/heroServiceSection" onClick={()=>setServicesOpen(false)} className='text-zinc-700 block py-2 px-2  hover:text-[#534BC3]'>UI/UX Design</Link>
                  <Link to="/WebDevelopment" onClick={()=>setServicesOpen(false)} className='text-zinc-700 block py-2 px-2  hover:text-[#534BC3]'>Web Development</Link>
                   <Link to="/AppDevelopment" onClick={()=>setServicesOpen(false)} className='text-zinc-700 block py-2 px-2  hover:text-[#534BC3]'>App Development</Link>
@@ -68,7 +68,7 @@ function Navbar() {
          
     </nav>
       {isOpen && (
-          <div className=' flex flex-col items-center mt-14 fixed w-full md:w-130 rounded-b-lg  z-90  gap-y-4 p-4 bg-white lg:hidden' >
+          <div className=' flex flex-col items-center mt-18 font-medium fixed w-full md:w-130 rounded-b-lg  z-90  gap-y-4 p-4 bg-white lg:hidden' >
         <Link to="/" onClick={()=>setIsOpen(false)} className='text-zinc-700  hover:text-[#534BC3]'>Home</Link>
         <div className='relative'>
            <button onClick={()=>setServicesOpen(!servicesOpen)} className='flex items-center gap-2 text-zinc-700  hover:text-[#534BC3]'>
