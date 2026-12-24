@@ -36,7 +36,7 @@ function FAQs() {
   }
   return (
     <section>
-      <div className='max-w-[1400px] mx-auto lg:px-20 px-10 py-15 lg:py-30'>
+      <div className='max-w-[1400px] mx-auto lg:px-20 px-8 py-10 lg:py-30'>
           < div className='flex  justify-center items-center gap-2 mb-5'> 
               
                 <h2 className='text-zinc-800 font-semibold text-2xl'>Frequently Asked Questions<span className='text-[#534BC3]'>(FAQs)</span></h2>

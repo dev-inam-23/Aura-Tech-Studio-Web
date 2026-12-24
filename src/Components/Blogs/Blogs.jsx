@@ -9,7 +9,7 @@ const Blogs = () => {
       const blogs = [
     
     {
-      title: "Web Development Insights",
+      title: "Artificial Intelligence & Future Tech",
       date: "28/05/2025",
       image: Blog1,
     },{
@@ -23,35 +23,35 @@ const Blogs = () => {
       image: Blog3,
     },
     {
-      title: "Artificial Intelligence & Future Tech",
+      title: " Web Development Insights",
       date: "28/05/2025",
       image: Blog4,
     },
   ]
   return (
       <section>
-          <div className='max-w-[1400px] mx-auto py-20 px-20 bg-zinc-100'>
+          <div className='max-w-350 mx-auto lg:py-20 py-8 lg:px-20 px-8 bg-zinc-100'>
         
             < div className='flex  justify-center items-center gap-2 mb-5'> 
                <hr className='flex w-10 border-2 text-zinc-700 ' />
                 <h1 className='text-[#534BC3] text-2xl'>Blogs</h1>
                 
             </div>
-            <div className='flex flex-col items-center text-center max-w-[500px] mx-auto'>
+            <div className='flex flex-col items-center text-center max-w-125 mx-auto'>
                 <h2 className='font-semibold text-2xl mb-4'>Explore What's New</h2>
                 <p>Explore quick insights on tech, design, and development straight from the experts at Aura Tech Studio.</p>
             </div>
 
-            <div className='grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-11 max-w-[1200px] mx-auto mt-10'>
+            <div className='grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-6 max-w-300 mx-auto mt-10'>
               {blogs.map((item,indx)=>(
                 <div key={indx} className='flex flex-col  h-ful overflow-hidden  '>
                     
-                      <img src={item.image} alt=" " className='w-full h-[160px] object-contain' />
+                      <img src={item.image} alt=" " className='max-w-97.5 xl:h-40 lg:h-32.5  h-42.5 object-cover rounded-lg' />
                     
                     <div className='mt-4 flex flex-col   '>
-                        <h3 className='text-[17px] min-h-[44px]   tracking-tight '>{item.title}</h3>
-                        <div className='flex  justify-between mt-3    '>
-                            <a className='text-[16px]' href="">Learn More</a>
+                        <h3 className='lg:text-[17px] min-h-12.25 text-balance font-medium   tracking-tight '>{item.title}</h3>
+                        <div className='flex  justify-between mt-1    '>
+                            <a className='text-[16px] hover:text-[#534BC3]' href="">Learn More</a>
                          <span className='text-zinc-600'>                            
                             {item.date}
                          </span>                        

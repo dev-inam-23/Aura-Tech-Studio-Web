@@ -22,11 +22,11 @@ function Navbar() {
 
 
   return (
-  <header className=' max-w-[1400px]  mx-auto flex  justify-center  ' >
-    <nav className='flex justify-between items-center fixed lg:w-full  mt-3 z-50 md:w-130  w-full
-    max-w-[1000px] mx-auto bg-white rounded-lg px-5'>
+  <header className=' max-w-350  mx-auto flex  justify-center   ' >
+    <nav className='flex justify-between items-center fixed lg:w-full py-2  mt-3 z-50 md:w-130  w-full
+    max-w-250 mx-auto bg-white rounded-lg px-5'>
       <div className='p-1 flex justify-center '>
-           <img src={logo} alt="" className='max-w-[140px]' />
+           <img src={logo} alt={logo} className='max-w-35' />
       </div>
       <div className='  items-center gap-x-8 lg:flex hidden' >
         <Link to="/" className='text-zinc-700  hover:text-[#534BC3]'>Home</Link>

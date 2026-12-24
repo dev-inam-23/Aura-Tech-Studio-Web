@@ -96,16 +96,16 @@ const Testemonial = () => {
 
   return (
     <section className="w-full overflow-hidden bg-white ">
-        <div className='max-w-[1400px] mx-auto flex flex-col items-center py-20 lg:py-30 lg:px-20 px-10   '>
-             < div className='flex w-[270px] justify-center items-center gap-2 mb-5   '> 
+        <div className='max-w-[1400px] mx-auto flex flex-col items-center py-20 lg:py-30 lg:px-20 px-8   '>
+             < div className='flex w-[270px] justify-center items-center gap-2 mb-4 md:mb-5   '> 
                <hr className='flex w-10  text-zinc-700 ' />
                 <h1 className='text-[#534BC3] text-2xl'>Client Reviews</h1>
             </div>
             <div className='lg:flex  max-w-[950px] lg:mt-15   gap-19'>
                 <div className='max-w-[390px] min-h-[148] flex items-end  '>
-                  <h2 className='font-bold lg:text-5xl md:text-4xl text-3xl leading-[60px]'>What <span className='text-[#534BC3]'>Our Client</span> Saying</h2>
+                  <h2 className='font-bold lg:text-5xl md:text-4xl text-3xl md:leading-[60px]'>What <span className='text-[#534BC3]'>Our Client</span> Saying</h2>
                 </div>
-                <div className='flex gap-5 items-center mt-5'>
+                <div className='flex gap-5 items-center md:mt-5 mt-3'>
                 <div className='max-w-[127px] flex  items-end'>
                     <img src={Arrow} alt="" />
                 </div>
@@ -128,12 +128,12 @@ const Testemonial = () => {
                                 <span>({reviews[activeIndex].rating.toFixed(1)})</span>
                                 </div>
                                   <div className=''>          
-                                <p className='text-zinc-800 text-[15px] leading-6 lg:mt-4 mt-3 min-h-[120px] sm:min-h[130px]' >{reviews[activeIndex].text}</p>
+                                <p className='text-zinc-800 text-[15px] leading-6 lg:mt-4 mt-3 min-h-[140px] ' >{reviews[activeIndex].text}</p>
                                 <h3 className='-mt-5 pl-8 font-semibold'>{reviews[activeIndex].name},<span>{reviews[activeIndex].role}</span></h3>
                                   </div>
                             </div>
                             {/* icons arrow */}
-                            <div className='flex  gap-5  '>
+                            <div className='flex  gap-5 mt-2  '>
                      <button onClick={()=> slideToLoop((activeIndex-1+ reviews.length)% reviews.length)}  className='bg-[#534BC3] text-white w-14 h-14 shrink-0 flex justify-center items-center text-3xl rounded-full p-1'>
                         <IoIosArrowBack/>
                      </button>                               

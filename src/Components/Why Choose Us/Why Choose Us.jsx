@@ -9,14 +9,14 @@ import Logo6 from '../../assets/logo6.png'
 const WhyChooseUs = () => {
   return (
     <section className=' bg-[#120F43] mx-auto'>
-        <div className='max-w-350 mx-auto px-20 pt-10 pb-12'>
+        <div className='max-w-350 mx-auto md:px-20 px-8 pt-10 pb-12'>
             <div className='flex  justify-center items-center gap-2 mb-5'> 
                <hr className='flex w-10 border-2 text-white' />
-                <h1 className=' text-2xl text-white'>Some Reason</h1>
+                <h1 className=' md:text-2xl text-[20px] text-white'>Some Reason</h1>
             </div>
-            <h1 className='text-center text-4xl text-white font-semibold'> Why Choose Us?</h1>
+            <h1 className='text-center md:text-4xl text-2xl text-white font-semibold'> Why Choose Us?</h1>
 
-            <div className='grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 max-w-300 gap-10 mt-15'>
+            <div className='grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 max-w-300 gap-10 mt-8 md:mt-15'>
               {pakcket.map((item , idx)=>(
                 <div key={item.id} className='border rounded-2xl border-[#DECAFE] p-5 flex  flex-col items-center'>
                     <div className=' w-20 h-20 flex justify-center items-center bg-white rounded-full mb-3'>

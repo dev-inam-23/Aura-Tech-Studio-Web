@@ -36,7 +36,7 @@ function Contact() {
     };
 
     return (
-        <section className=' bg-zinc-100 px-10 lg:px-10 max-w-[1400px] mx-auto'>
+        <section className=' bg-zinc-100 px-8 lg:px-10 max-w-[1400px] mx-auto'>
             <div className='max-w-[1300px] mx-auto py-8 sm:py-10 lg:px-8 xl:px-20 '>
                 <div className='grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] max-w-[1140px] mx-auto lg:px-5 lg:py-16 gap-6 lg:gap-8'>
                     {/* left side */}
@@ -57,7 +57,7 @@ function Contact() {
                         </div>
                     </div>
                     {/* right side */}
-                    <div className='w-full bg-[#F8F8FB] rounded-[16px] p-4 sm:p-6 md:p-8 relative overflow-hidden'>
+                    <div className='w-full bg-[#F8F8FB] rounded-[16px] p-4  md:p-8 relative overflow-hidden'>
                         <h2 className='relative z-10 text-base sm:text-lg lg:text-[23px] font-semibold'>We’d love hear from You! <br /> Let’s get in touch</h2>
                         <img src={contactImg} alt="" className='absolute z-0 right-0 top-0 w-20 sm:w-24 md:w-30 pointer-events-none' />
                         <form onSubmit={handleSubmit} className='relative z-10 mt-4 lg:mt-8'>
@@ -97,10 +97,10 @@ function Contact() {
                             </div>
                             <div className='w-full flex flex-col mb-5 mt-4'>
                                 <label htmlFor="">Message</label>
-                                <textarea value={form.message} onChange={handleChange} name="message" id="" placeholder='Type Your Message Here..' className='w-full border focus:outline-none border-zinc-500 rounded-lg px-3 py-4 sm:py-5'></textarea>
+                                <textarea value={form.message} onChange={handleChange} name="message" id="" placeholder='Type Your Message Here..' className='w-full border focus:outline-none border-zinc-500 rounded-lg px-3 py-4 sm:py-5 '></textarea>
                                 {error.message && <p className='text-red-500 text-[14px]'>{error.message}</p>}
 
-                                <button type='submit' className='w-fit mt-6 sm:mt-10 bg-[#534BC3] text-white rounded-lg text-base sm:text-lg px-5 sm:px-6 py-3 font-semibold'>Send Message</button>
+                                <button type='submit' className='w-fit mt-6 sm:mt-10 bg-[#534BC3] hover:bg-[white] border-2 duration-200 hover:border-[#534BC3] hover:text-[#534BC3] text-white rounded-lg text-base sm:text-lg px-5 sm:px-6 py-3 font-semibold'>Send Message</button>
                             </div>
                         </form>
                     </div>

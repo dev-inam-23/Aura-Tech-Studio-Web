@@ -7,7 +7,7 @@ import Right from '../../assets/ContactRight.png'
 function ContactHeader() {
   return (
     <section>
-        <div className='max-w-[1400px] mx-auto  bg-[#120F43] pt-10 text-amber-50 flex justify-between items-center '>
+        <div className='max-w-350 mx-auto  bg-[#120F43] pt-10 text-amber-50 flex justify-between items-center '>
              <div className='max-w-30 flex p-1'>
                 <img src={Left} alt="" />
              </div>

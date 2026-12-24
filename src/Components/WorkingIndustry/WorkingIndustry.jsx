@@ -32,8 +32,8 @@ const WorkingIndustry = () => {
     }
   ]
   return (
-    <section className='lg:px-20 px-5 py-10'>
-        <div className='max-w-[1140px] w-full mx-auto lg:px-20 lg:py-20 py-15 px-6 bg-zinc-100'>
+    <section className='lg:px-20 px-4 py-8'>
+        <div className='max-w-[1140px] w-full mx-auto lg:px-20 lg:py-20 py-15 px-4 bg-zinc-100'>
         <div className='grid lg:grid-cols-2 grid-cols-1' >
            <div className='max-w-[400px] mb-6'>
             < div className='flex w-fit justify-center items-center gap-2 mb-5'> 

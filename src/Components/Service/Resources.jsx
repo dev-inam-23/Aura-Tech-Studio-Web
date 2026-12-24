@@ -4,7 +4,7 @@ import React from 'react'
 
 function Resources({title,data}) {
   return (
-    <section className='max-w-[1400px] mx-auto py-20 lg:px-20 px-10'>
+    <section className='max-w-350 mx-auto py-20 lg:px-20 px-10'>
         <div>
             <span className='text-[16px] text-[#534BC3]'>Our Specializations in</span>
             <h2 className='font-bold text-2xl text-zinc-800 mt-2'>{title}</h2>
@@ -12,7 +12,7 @@ function Resources({title,data}) {
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:gap-10 gap-5  mt-15  auto-rows-fr'>
        {data.map((product,indx)=>(
          
-            <div key={indx} className='  max-w-[398px] p-4 w-full bg-zinc-50 rounded-lg group  hover:bg-[#413B98] hover:text-white'>
+            <div key={indx} className='  max-w-99.5 p-4 w-full bg-zinc-50 rounded-lg group  hover:bg-[#413B98] hover:text-white'>
           <div className='flex rounded-lg w-16 h-16 justify-center items-center group-hover:bg-zinc-200 bg-[#DECAFE] '>
             <img src={product.image} alt="" className=' object-contain' />
             
