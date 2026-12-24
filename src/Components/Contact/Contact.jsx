@@ -36,7 +36,7 @@ function Contact() {
     };
 
     return (
-        <section className=' bg-zinc-100 px-8 lg:px-10 max-w-350 mx-auto'>
+        <section className=' bg-zinc-100 px-8 lg:px-10  mx-auto'>
             <div className='max-w-325 mx-auto py-8  sm:py-10 lg:px-8 xl:px-20 '>
                 <div className='grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] max-w-285 mx-auto lg:px-5 lg:py-16 gap-6 lg:gap-8'>
                     {/* left side */}

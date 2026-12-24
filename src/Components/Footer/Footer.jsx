@@ -8,7 +8,7 @@ import Location from '../../assets/Location.png'
 
 const Footer = () => {
   return (
-  <footer className='bg-[#120F43] pt-10 px-10 lg:px-20 sm:px-10  max-w-[1400px] mx-auto'>
+  <footer className='bg-[#120F43] pt-10 px-10 lg:px-20 sm:px-10  mx-auto'>
       <div className='w-full max-w-[1300px] mx-auto pb-10'>
         <div className='bg-white w-[100px] h-[100px] p-2 flex justify-center items-center rounded-full'>
           <img src={FooterTmg} alt="Logo" className='w-full' />
