@@ -55,13 +55,13 @@ function FAQs() {
                    <div className='flex justify-between  items-center gap-5'>
                     <div className='flex gap-3 mt-5' >
                       <span className='text-gray-400 text-[18px] font-bold'>0{idx + 1}</span>
-                      <h3 className='text-[18px] font-semibold'>{item.question}</h3>
+                      <h3 className='md:text-[18px] tracking-tight font-semibold'>{item.question}</h3>
                     </div>
 
                      <span className='text-gray-500 text-[18px]'>{isOpen? <FaChevronUp />:<FaChevronDown/>}</span>
                   </div>
                   {isOpen && (
-                    <p className='text-gray-500 text-[14px] mt-1 px-[30px]'>{item.answer}</p>
+                    <p className='text-gray-500 text-[14px] mt-1 md:px-[30px] px-5 '>{item.answer}</p>
                   )}
                  </div>
                   

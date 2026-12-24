@@ -37,7 +37,7 @@ const Blogs = () => {
                 <h1 className='text-[#534BC3] text-2xl'>Blogs</h1>
                 
             </div>
-            <div className='flex flex-col items-center text-center max-w-125 mx-auto'>
+            <div className='flex flex-col  text-center max-w-125 mx-auto'>
                 <h2 className='font-semibold text-2xl mb-4'>Explore What's New</h2>
                 <p>Explore quick insights on tech, design, and development straight from the experts at Aura Tech Studio.</p>
             </div>
