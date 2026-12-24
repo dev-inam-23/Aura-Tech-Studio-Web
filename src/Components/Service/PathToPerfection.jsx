@@ -20,7 +20,7 @@ const steps = [
 function PathToPerfection() {
   const [active,setActive]=useState(0)
   return (
-    <section className='max-w-350 mx-auto md:px-20 px-8 lg:py-20 py-10 bg-[#120F43] text-white'>
+    <section className=' mx-auto md:px-20 px-8 lg:py-20 py-10 bg-[#120F43] text-white'>
       <div className='flex flex-col'>
        <div className='max-w-185  '>
          <h2 className='font-semibold lg:text-[30px] md:text-3xl text-2xl '>Our Path to Perfection</h2>
