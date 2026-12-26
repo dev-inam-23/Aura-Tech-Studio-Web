@@ -17,7 +17,7 @@ function Portfolio() {
   return (
     
     <section>
-      <div className='bg-[#120F43] max-w-[1400px] mx-auto lg:px-20 px-8 pt-15 pb-8'>
+      <div className='bg-[#120F43]  mx-auto lg:px-20 px-8 pt-15 pb-8'>
           <div className='  text-white max-w-[500px] mx-auto flex flex-col text-center items-center lg:mt-20 mt-10  '>
              <h2 className='md:text-[30px] text-2xl font-bold'>All case studies</h2>
              <p className='text-zinc-100 mt-3 text-[16px] '>Explore our portfolio of exceptional web design and custom Webflow websites that drive results for businesses worldwide.</p>
